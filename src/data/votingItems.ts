@@ -5,6 +5,7 @@ export type VotingItem = {
   description: string
 }
 
+// Central data source for the reusable VotingCard components.
 export const votingItems: VotingItem[] = [
   {
     id: 'spider-verse',

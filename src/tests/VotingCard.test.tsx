@@ -26,6 +26,7 @@ describe('VotingCard', () => {
   })
 
   it('calls onVote with the item id when the vote button is clicked', async () => {
+    // The parent context owns state, so the card reports which item was clicked.
     const user = userEvent.setup()
     const onVote = vi.fn()
 
