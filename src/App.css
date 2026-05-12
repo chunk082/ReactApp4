@@ -1,0 +1,137 @@
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.app-heading {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.app-heading h1 {
+  margin: 8px 0 12px;
+}
+
+.eyebrow,
+.category {
+  color: #2563eb;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.voting-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.voting-card,
+.results-summary {
+  border: 1px solid #d8dee9;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(31, 41, 55, 0.08);
+}
+
+.voting-card {
+  min-height: 240px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.voting-card h2,
+.results-summary h2 {
+  color: #111827;
+}
+
+.voting-card h2 {
+  margin: 10px 0 12px;
+}
+
+.voting-card p,
+.app-heading p,
+.results-summary p {
+  color: #4b5563;
+}
+
+.card-actions,
+.results-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.vote-count {
+  min-width: 86px;
+  color: #111827;
+  font-weight: 700;
+}
+
+button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 6px;
+  padding: 0 18px;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.32);
+  outline-offset: 3px;
+}
+
+.results-summary {
+  margin-top: 20px;
+  padding: 24px;
+}
+
+.results-summary h2 {
+  margin: 8px 0;
+}
+
+.secondary-button {
+  color: #111827;
+  background: #facc15;
+  white-space: nowrap;
+}
+
+.secondary-button:hover {
+  background: #eab308;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 24px, 560px);
+    padding: 28px 0;
+  }
+
+  .voting-list {
+    grid-template-columns: 1fr;
+  }
+
+  .card-actions,
+  .results-summary {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .vote-count {
+    min-width: 0;
+  }
+}
